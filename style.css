@@ -1,0 +1,58 @@
+/* Background mathe text style */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 20px;
+    color: #333;
+}
+
+h1, h2 {
+    color: #1a73e8; /* Blue color heading ge */
+}
+
+/* Products pakka pakkadalli baroke */
+#product-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Prathi product box design */
+#product-list > div {
+    background-color: white !important;
+    border: none !important;
+    border-radius: 10px; /* Corners round madoke */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Box ge shadow */
+    text-align: center;
+    padding: 20px !important;
+    transition: transform 0.2s;
+}
+
+/* Mouse mela hodaaga box swalpa mela baroke */
+#product-list > div:hover {
+    transform: translateY(-5px);
+}
+
+/* Add to Cart button design */
+button {
+    background-color: #28a745; /* Green color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Button mele mouse hodaaga color dark aagoke */
+button:hover {
+    background-color: #218838;
+}
+
+/* Cart section design */
+hr {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
